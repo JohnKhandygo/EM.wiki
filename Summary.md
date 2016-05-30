@@ -80,6 +80,8 @@
 
 Классы, реализующие слой хранения данных могут быть найдены в [пакете](https://github.com/JohnKhandygo/EM/tree/master/application/src/main/java/com/kspt/khandygo/em/dao)
 
+Описание схемы хранения представлено [здесь](https://github.com/JohnKhandygo/EM/blob/master/application/create_scheme.sql)
+
 ## 10. Проектирование сервисного слоя и слоя представления
 
 На этапе написания уровня доступа к приложению решено было использовать web клиент. Коммуникацию между клиентом и сервером было решено обеспечивать через REST-интерфейс. 
